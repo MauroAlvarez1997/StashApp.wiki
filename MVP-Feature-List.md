@@ -30,3 +30,6 @@
 
 ## Picture
 * Users will be able to upload a profile picture for others to see in transactions.
+
+## Search
+* Users will be able to search and filter their transactions.
