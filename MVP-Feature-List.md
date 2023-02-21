@@ -24,9 +24,8 @@
 
 ## Funds
 * Users will have fund they can use for transactions as well, both outgoing and incoming.
-
-## Profile
-* Users will be able to view update and delete their user information/profile.
+* Users will be able to view and create funds for their accounts instead of sending and accepting money directly to the cards they have on file.
+* This means users will also be able to 'cash out' and delete their account balance while also being able to update it as they receive from uthers or transfer money in from their cards
 
 ## Picture
 * Users will be able to upload a profile picture for others to see in transactions.
